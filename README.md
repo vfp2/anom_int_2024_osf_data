@@ -7,8 +7,8 @@ Mirror of the open data and preregistrations for:
 > Metascientific Framework.* PsyArXiv. https://doi.org/10.31234/osf.io/wkjdu_v1
 
 Upstream (canonical): OSF project https://osf.io/vuscn. Mirrored 2026-12-11.
-**The OSF project declares no licence.** All rights remain with the authors. This
-mirror is private, kept for preservation and reproducibility only.
+**The OSF project declares no licence.** All rights remain with the authors.
+Mirror is kept for preservation and reproducibility only; it grants no licence. Cite the OSF original (osf.io/vuscn) and the paper (doi:10.31234/osf.io/wkjdu_v1).
 
 | File | Upstream | SHA-256 |
 |---|---|---|
